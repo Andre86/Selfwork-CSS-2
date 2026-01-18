@@ -1,0 +1,230 @@
+* {
+    font-family: "Atkinson Hyperlegible Mono", sans-serif}
+    
+    body {
+        padding: 0px;
+        margin: 0px;
+    }
+    h1, h2, h3 {
+        font-family: "Electrolize", sans-serif;
+        
+    }
+    nav{
+        
+        background-color: black;
+        color: white;
+        top: 0px;
+        
+        
+    }
+    
+    nav ul {
+        
+        display: flex;
+        margin: 0px;
+        justify-content: center;
+        height: 70px;
+        
+        
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        
+    }
+
+a {
+  padding: 10px 20px;
+  background-color: none;
+  border: 1px solid transparent; /
+  transition: border-bottom-color 0.3s ease; 
+
+}
+
+a:hover{
+
+    border-bottom-color: #FF6000;
+}
+
+
+
+
+
+
+    nav li {
+        
+        list-style-type: none;
+        margin: 0px 20px;
+    }
+    
+    .intestazione {
+        min-height: 100vh;
+        background-image: url(https://picsum.photos/1000);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: 100%;
+        display: flex;
+        justify-content:center;
+        align-items:center;
+    }
+    
+    h1{
+        text-align: center;
+        font-size: 50px;
+        letter-spacing: 6px;
+        color: red;
+    }
+    
+    .products {
+        font-size: 35px;
+        text-decoration: underline dotted;
+    }
+    
+    footer {
+        min-height: 25vh;
+        background-color: black;
+        color: white;
+        display: flex;
+        width: 100%;
+        clear: both; 
+    }
+    
+    
+    .btn-custom {
+        background-color: black;
+        width: 300px;
+        color: white;
+        cursor: pointer;
+        
+        /* box model: appartiene a tutti i tag - il padding va 
+        in senso orario: top, right, bottom, left -
+        
+        se metto due valori vale il primo per 
+        l'asse y, l'altro per l'asse x -
+        
+        se ne metto tre: il primo è top, il secondo asse x, il terzo bottom*/
+        
+        padding: 20px;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
+        
+        
+    }
+    /* il margin lavora sull'esterno e funzione
+    come il padding */
+    
+    article {
+        
+        width: 60%;
+        min-height: 100%;
+        display: inline-block;
+        padding: 50px;
+        border: 2px solid black;
+        
+        
+    }
+    
+    aside {
+        background-color: yellow;
+    }
+    
+    /* flexbox: è una proprietà display:flex
+    che diamo ad un elemento html
+    lo diamo al PADRE degli elementi
+    ci permette di far si che un elemento
+    HTML possa muovere i FIGLI DIRETTI
+    attraverso delle proprietà CSS
+    nel caso ns specifico, se voglio
+    dare agli ARTICLE la proprietà flexbox
+    dovrò far riferimento alla SECTION, suo padre*/
+    
+    
+    .flex {
+        display: flex;
+        
+        /* mi permette di muovere orizzontalmente 
+        i figli diretti di un flexbox*/
+        justify-content: space-evenly;
+        min-height: 100vh;
+        /* mi permette di muovere
+        verticalmente i figli di un flexbox */
+        
+        
+    }
+    
+    .article-flex {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        
+    }
+    
+    /*  position
+    
+    static
+    fixed
+    sticky
+    relative
+    absolute*/
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    /* media queries: keywords che riadattano il codice css in base alle dimensioni schermo di riferimento 
+    
+    */
+    
+    @media screen and (max-width: 900px){ 
+        
+        .intestazione {
+            
+            min-height: 70vh;
+        }
+        
+    }
+    
+    /* media query degli smartphone */
+    @media screen and (max-width: 600px){ 
+        
+        .intestazione {
+            
+            min-height: 40vh;
+        }
+        h1 {
+            font-size: 30px;
+        }
+        article {
+            width: 99%;
+            padding: 0px;
+            
+            
+        }
+        .flex {
+            flex-direction: column;
+            padding: 0px;
+            margin: 0px;
+            
+        }
+        img {
+            width: 50%;
+        }
+        .products 
+        {
+            font-size: 20px;
+        }
+        nav li{
+            margin: 0px 10px;
+        }
+        
+        
+    }
+    
